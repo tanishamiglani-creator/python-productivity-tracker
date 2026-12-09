@@ -1,0 +1,6 @@
+task_id,title,category,priority,due_date,estimated_hours,actual_hours,status,completed_date
+101,Complete CSE103 Python Assignment,Academic,High,2026-12-08,4.0,3.5,Completed,2026-12-07
+102,Build Web Dev Portfolio Page,Project,High,2026-12-09,5.0,5.5,Completed,2026-12-07
+103,Statistics Practice Problems,Academic,Medium,2026-12-10,2.5,2.0,Completed,2026-12-07
+104,Prepare GitHub Repository README,Project,Medium,2026-12-11,1.5,0.0,Pending,
+105,Evening Cardio & Walk,Health,Low,2026-12-08,1.0,1.0,Completed,2026-12-07
